@@ -15,7 +15,7 @@ Public trust artifacts for the [Vardoger](https://vardoger.app) project. This re
 ## Signing key fingerprint
 
 ```
-3D09 BF9F 4B72 E6FB 8146  38F0 4C3C F6E9 AEF1 6F48
+448A 7975 CD60 EC89 3945  263F 7A60 6D98 895A D2F4
 ```
 
 The same fingerprint must appear:
